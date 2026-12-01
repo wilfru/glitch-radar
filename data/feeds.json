@@ -1,6 +1,6 @@
 {
   "RedFlagDeals Hot Deals": {
-    "ok_at": "2026-12-01T04:13:23Z",
+    "ok_at": "2026-12-01T04:14:01Z",
     "items": 15,
     "last_error": null,
     "sample": [
@@ -10,7 +10,7 @@
     ]
   },
   "camelcamelcamel CA top drops": {
-    "ok_at": "2026-12-01T04:13:23Z",
+    "ok_at": "2026-12-01T04:14:01Z",
     "items": 20,
     "last_error": null,
     "sample": [
@@ -20,7 +20,7 @@
     ]
   },
   "Slickdeals frontpage": {
-    "ok_at": "2026-12-01T04:13:24Z",
+    "ok_at": "2026-12-01T04:14:02Z",
     "items": 25,
     "last_error": null,
     "sample": [
@@ -30,7 +30,7 @@
     ]
   },
   "iPhone in Canada deals": {
-    "ok_at": "2026-12-01T04:13:26Z",
+    "ok_at": "2026-12-01T04:14:02Z",
     "items": 10,
     "last_error": null,
     "sample": [
@@ -40,23 +40,33 @@
     ]
   },
   "SmartCanucks": {
-    "ok_at": "2026-12-01T04:13:26Z",
+    "ok_at": "2026-12-01T04:14:02Z",
     "items": 20,
     "last_error": null,
     "sample": [
-      "Freshco Ontario: Scene+ Bonus Redemption Event December 3rd \u2013 9th: Get 20% Back in Scene+ Points",
-      "Giant Tiger Canada Flyer Deals December 2nd \u2013 8th",
+      "Freshco Ontario: Scene+ Bonus Redemption Event December 3rd – 9th: Get 20% Back in Scene+ Points",
+      "Giant Tiger Canada Flyer Deals December 2nd – 8th",
       "Calvin Klein Canada Cyber Monday Sale Deals 2026 *LIVE*: 50% off Sitewide, 40% off Underwear + Extra 25% off Sale"
     ]
   },
   "9to5Toys": {
-    "ok_at": "2026-12-01T04:13:26Z",
+    "ok_at": "2026-12-01T04:14:02Z",
     "items": 50,
     "last_error": null,
     "sample": [
-      "Best price ever: Black Apple Watch Ultra 4 $150 off \u2013 Rare Cyber Monday deals on multiple sizes/bands now live",
-      "LAST CHANCE to score Anker\u2019s Cyber Monday deals before they\u2019re gone: Up to 50% off Qi2.2 chargers, power banks, more",
-      "ENDS TONIGHT \u2013 Last chance at Amazon\u2019s massive 2026 Cyber Monday sale"
+      "Best price ever: Black Apple Watch Ultra 4 $150 off – Rare Cyber Monday deals on multiple sizes/bands now live",
+      "LAST CHANCE to score Anker’s Cyber Monday deals before they’re gone: Up to 50% off Qi2.2 chargers, power banks, more",
+      "ENDS TONIGHT – Last chance at Amazon’s massive 2026 Cyber Monday sale"
+    ]
+  },
+  "MobileSyrup": {
+    "ok_at": "2026-12-01T04:14:02Z",
+    "items": 20,
+    "last_error": null,
+    "sample": [
+      "Trivia game Krillion will have you diving deep for rare answers",
+      "New on Prime Video Canada: December 2026",
+      "Canada’s Black Friday sales grew, but not every sale was a deal"
     ]
   }
 }
