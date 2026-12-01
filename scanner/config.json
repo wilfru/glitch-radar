@@ -23,13 +23,13 @@
     },
     {
       "name": "r/PriceErrors",
-      "url": "https://www.reddit.com/r/PriceErrors/new/.rss",
+      "url": "https://old.reddit.com/r/PriceErrors/new/.rss",
       "require": ["amazon"],
       "enabled": true
     },
     {
       "name": "r/BapcSalesCanada",
-      "url": "https://www.reddit.com/r/bapcsalescanada/new/.rss",
+      "url": "https://old.reddit.com/r/bapcsalescanada/new/.rss",
       "require": ["amazon"],
       "enabled": false
     }
