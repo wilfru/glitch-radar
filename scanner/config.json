@@ -1,41 +1,65 @@
 {
   "keepa_domain": 6,
-  "keepa_price_types": [0, 1],
+  "keepa_price_types": [
+    0,
+    1
+  ],
   "min_drop_percent": 70,
   "glitch_drop_percent": 85,
   "min_price_cents": 1500,
   "max_pushes_per_run": 8,
   "keep_on_dashboard": 200,
   "forget_after_days": 14,
-
   "glitch_keywords": [
-    "price error", "pricing error", "price mistake", "glitch", "[pe]", "(pe)",
-    "mispriced", "misprice", "error?", "for free", "$0.0", "penny", "99% off",
-    "95% off", "90% off"
+    "price error",
+    "pricing error",
+    "price mistake",
+    "glitch",
+    "[pe]",
+    "(pe)",
+    "mispriced",
+    "misprice",
+    "error?",
+    "for free",
+    "$0.0",
+    "penny",
+    "99% off",
+    "95% off",
+    "90% off"
   ],
-
   "rss_feeds": [
     {
       "name": "RedFlagDeals Hot Deals",
       "url": "https://forums.redflagdeals.com/feed/forum/9",
-      "require": ["amazon"],
+      "require": [
+        "amazon"
+      ],
       "enabled": true
     },
     {
       "name": "r/PriceErrors",
       "url": "https://old.reddit.com/r/PriceErrors/new/.rss",
-      "require": ["amazon"],
-      "enabled": true
+      "require": [
+        "amazon"
+      ],
+      "enabled": false,
+      "note": "Reddit blocks GitHub's servers (returns a block page), so this feed is off"
     },
     {
       "name": "r/BapcSalesCanada",
       "url": "https://old.reddit.com/r/bapcsalescanada/new/.rss",
-      "require": ["amazon"],
-      "enabled": false
+      "require": [
+        "amazon"
+      ],
+      "enabled": false,
+      "note": "Reddit blocks GitHub's servers (returns a block page), so this feed is off"
     }
   ],
-
   "watchlist": [
-    { "asin": "B0EXAMPLE1", "target": 49.99, "note": "Replace with a real ASIN (the B0... code in an amazon.ca/dp/ link)" }
+    {
+      "asin": "B0EXAMPLE1",
+      "target": 49.99,
+      "note": "Replace with a real ASIN (the B0... code in an amazon.ca/dp/ link)"
+    }
   ]
 }
