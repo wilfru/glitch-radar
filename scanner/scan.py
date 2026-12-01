@@ -35,7 +35,7 @@ KEEPA = "https://api.keepa.com"
 AMAZON_HOSTS = {1: "amazon.com", 2: "amazon.co.uk", 3: "amazon.de", 4: "amazon.fr",
                 6: "amazon.ca", 8: "amazon.it", 9: "amazon.es", 11: "amazon.com.mx"}
 
-PCT_RE = re.compile(r"(?:-\s?(\d{2,3})\s?%|(\d{2,3})\s?%\s*(?:off|drop|down|price drop|less|cheaper|rabais))", re.I)
+PCT_RE = re.compile(r"(?:-\s?(\d{2,3})(?:\.\d+)?\s?%|down\s+(\d{2,3})(?:\.\d+)?\s?%|(\d{2,3})(?:\.\d+)?\s?%\s*(?:off|drop|down|price drop|less|cheaper|rabais))", re.I)
 UPTO_RE = re.compile(r"(?:up to|jusqu'?[àa])\s*-?\d{2,3}\s?%(?:\s*off)?", re.I)  # sale roundups, not one item
 WAS_RE = re.compile(r"\$\s?(\d+(?:[.,]\d{1,2})?)[^$]{0,25}?(?:was|reg\.?|list|retail|orig)[^$]{0,6}\$\s?(\d+(?:[.,]\d{1,2})?)", re.I)
 FEEDS = ROOT / "data" / "feeds.json"
@@ -93,7 +93,7 @@ def classify_post(title, cfg):
     low = text.lower()
     glitch = any(k in low for k in cfg["glitch_keywords"])
     m = PCT_RE.search(text)
-    pct = int(m.group(1) or m.group(2)) if m else None
+    pct = int(next(g for g in m.groups() if g)) if m else None
     if pct is None:  # "$19.99 (was $199.99)"
         w = WAS_RE.search(text)
         if w:

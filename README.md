@@ -16,9 +16,8 @@ GitHub Actions (every 15 min)          your iPhone
 |---|---|---|
 | RedFlagDeals Hot Deals | free | Amazon.ca posts mentioning a price error, or 70%+ off |
 | camelcamelcamel CA top drops | free | Amazon.ca's biggest daily price drops |
-| Slickdeals price-mistake search | free | Posts flagged as price mistakes (US) |
 | Slickdeals frontpage, 9to5Toys | free | Amazon.com deals 70%+ off (US) |
-| MobileSyrup, iPhone in Canada, BargainMoose, SmartCanucks | free | Canadian Amazon deals 70%+ off |
+| MobileSyrup, iPhone in Canada, SmartCanucks | free | Canadian Amazon deals 70%+ off |
 | Keepa (optional) | paid API plan | Any Amazon.ca product far below its 30-day average |
 
 Each scan records whether every feed worked in `data/feeds.json`. A feed's first successful read is saved without alerts, so adding a feed never floods your phone with old posts. Reddit feeds are off because Reddit blocks GitHub's servers.

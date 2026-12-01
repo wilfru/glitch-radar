@@ -44,14 +44,6 @@
       "note": "Amazon.ca's biggest price drops of the day, tracked by camelcamelcamel"
     },
     {
-      "name": "Slickdeals price mistakes",
-      "url": "https://slickdeals.net/newsearch.php?q=price+mistake&searcharea=deals&searchin=first&rss=1",
-      "require": [],
-      "enabled": true,
-      "note": "US site; posts whose title says price mistake",
-      "force_kind": "glitch"
-    },
-    {
       "name": "Slickdeals frontpage",
       "url": "https://slickdeals.net/newsearch.php?mode=frontpage&searcharea=deals&searchin=first&rss=1",
       "require": [
@@ -61,8 +53,8 @@
       "note": "US site, Amazon.com"
     },
     {
-      "name": "MobileSyrup deals",
-      "url": "https://mobilesyrup.com/category/deals/feed/",
+      "name": "MobileSyrup",
+      "url": "https://mobilesyrup.com/feed/",
       "require": [
         "amazon"
       ],
@@ -82,7 +74,8 @@
       "require": [
         "amazon"
       ],
-      "enabled": true
+      "enabled": false,
+      "note": "feed address returns 404"
     },
     {
       "name": "SmartCanucks",
