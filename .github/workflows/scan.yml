@@ -33,6 +33,6 @@ jobs:
         run: |
           git config user.name "glitch-radar"
           git config user.email "glitch-radar@users.noreply.github.com"
-          git add docs/deals.json data/seen.json
+          git add docs/deals.json data/seen.json data/feeds.json
           git diff --cached --quiet || git commit -m "scan $(date -u +%FT%TZ)"
           git push
