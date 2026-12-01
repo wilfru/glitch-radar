@@ -1,0 +1,80 @@
+{
+  "RedFlagDeals Hot Deals": {
+    "ok_at": "2026-12-01T04:13:23Z",
+    "items": 15,
+    "last_error": null,
+    "sample": [
+      "[Canadian Tire] [Black Friday] Noma 2.5m - 3 outlet extension cords - $2.99",
+      "[Canadian Tire] JLAB Epic USB HD 2K Video Webcam $19.96",
+      "[Home Depot] Anvil 1-1/4in precision cut oscillating tool blade - $1"
+    ]
+  },
+  "camelcamelcamel CA top drops": {
+    "ok_at": "2026-12-01T04:13:23Z",
+    "items": 20,
+    "last_error": null,
+    "sample": [
+      "Josef Albers in Mexico - down 30.54% ($23.24) to $52.85 from $76.09",
+      "ESV Journaling Bible, Interlea...Mahogany, Mosaic Cross Design) - down 20.77% ($20.30) to $77.43 from $97.73",
+      "The Guide to Chinese Cooking: ...hrough China's Favorite Dishes - down 14.48% ($6.40) to $37.80 from $44.20"
+    ]
+  },
+  "Slickdeals price mistakes": {
+    "ok_at": "2026-12-01T04:13:24Z",
+    "items": 25,
+    "last_error": null,
+    "sample": [
+      "Flashpoint - XPLOR 600 PRO II TTL R2 600ws 2.4GHz Battery-Powered All-In-One Outdoor Flash, Bundle with, 48\" EZ Lock Octa $699",
+      "$1.99 Each: Hotline Miami & Hotline Miami 2: Wrong Number @ Loaded",
+      "Luzz Inferno M1 20% off $191.2"
+    ]
+  },
+  "Slickdeals frontpage": {
+    "ok_at": "2026-12-01T04:13:24Z",
+    "items": 25,
+    "last_error": null,
+    "sample": [
+      "3-Pk 6' GHEREL MFi-Certified Braided USB-C to Lightning Cables (Blue/White) $3.50",
+      "10-Pc Bosch T-Shank Jig Saw Blade Set for Wood & Metal $8",
+      "256GB Apple iPad Air M4 Chip 11\" Wi-Fi Tablet (2026, Various) $699 + Free S&H"
+    ]
+  },
+  "MobileSyrup deals": {
+    "last_error": "HTTP Error 404: Not Found",
+    "last_error_at": "2026-12-01T04:13:26Z"
+  },
+  "iPhone in Canada deals": {
+    "ok_at": "2026-12-01T04:13:26Z",
+    "items": 10,
+    "last_error": null,
+    "sample": [
+      "Costco Canada Cyber Monday 2026: Deals on TVs, Laptops and More",
+      "Amazon Canada Cyber Monday Deals: AirPods, Switch 2, TVs and More",
+      "Fizz Undercuts Public Mobile With a $34 Cyber Monday Plan"
+    ]
+  },
+  "BargainMoose": {
+    "last_error": "HTTP Error 404: Not Found",
+    "last_error_at": "2026-12-01T04:13:26Z"
+  },
+  "SmartCanucks": {
+    "ok_at": "2026-12-01T04:13:26Z",
+    "items": 20,
+    "last_error": null,
+    "sample": [
+      "Freshco Ontario: Scene+ Bonus Redemption Event December 3rd – 9th: Get 20% Back in Scene+ Points",
+      "Giant Tiger Canada Flyer Deals December 2nd – 8th",
+      "Calvin Klein Canada Cyber Monday Sale Deals 2026 *LIVE*: 50% off Sitewide, 40% off Underwear + Extra 25% off Sale"
+    ]
+  },
+  "9to5Toys": {
+    "ok_at": "2026-12-01T04:13:26Z",
+    "items": 50,
+    "last_error": null,
+    "sample": [
+      "Best price ever: Black Apple Watch Ultra 4 $150 off – Rare Cyber Monday deals on multiple sizes/bands now live",
+      "LAST CHANCE to score Anker’s Cyber Monday deals before they’re gone: Up to 50% off Qi2.2 chargers, power banks, more",
+      "ENDS TONIGHT – Last chance at Amazon’s massive 2026 Cyber Monday sale"
+    ]
+  }
+}
