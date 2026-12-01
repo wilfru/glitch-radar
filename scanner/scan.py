@@ -35,7 +35,10 @@ KEEPA = "https://api.keepa.com"
 AMAZON_HOSTS = {1: "amazon.com", 2: "amazon.co.uk", 3: "amazon.de", 4: "amazon.fr",
                 6: "amazon.ca", 8: "amazon.it", 9: "amazon.es", 11: "amazon.com.mx"}
 
-PCT_RE = re.compile(r"(\d{2,3})\s*%\s*off", re.I)
+PCT_RE = re.compile(r"(?:-\s?(\d{2,3})\s?%|(\d{2,3})\s?%\s*(?:off|drop|down|price drop|less|cheaper|rabais))", re.I)
+UPTO_RE = re.compile(r"(?:up to|jusqu'?[àa])\s*-?\d{2,3}\s?%(?:\s*off)?", re.I)  # sale roundups, not one item
+WAS_RE = re.compile(r"\$\s?(\d+(?:[.,]\d{1,2})?)[^$]{0,25}?(?:was|reg\.?|list|retail|orig)[^$]{0,6}\$\s?(\d+(?:[.,]\d{1,2})?)", re.I)
+FEEDS = ROOT / "data" / "feeds.json"
 PRICE_RE = re.compile(r"\$\s?(\d+(?:[.,]\d{1,2})?)")
 
 
@@ -86,10 +89,19 @@ def parse_feed(xml_bytes):
 
 def classify_post(title, cfg):
     """Return (kind, drop_pct) or None if the post is not interesting."""
-    low = title.lower()
+    text = UPTO_RE.sub(" ", title)
+    low = text.lower()
     glitch = any(k in low for k in cfg["glitch_keywords"])
-    m = PCT_RE.search(title)
-    pct = int(m.group(1)) if m else None
+    m = PCT_RE.search(text)
+    pct = int(m.group(1) or m.group(2)) if m else None
+    if pct is None:  # "$19.99 (was $199.99)"
+        w = WAS_RE.search(text)
+        if w:
+            now_p, was_p = (float(x.replace(",", ".")) for x in w.groups())
+            if was_p > now_p > 0:
+                pct = round((1 - now_p / was_p) * 100)
+    if pct is not None and pct >= cfg["glitch_drop_percent"]:
+        glitch = True
     if glitch:
         return "glitch", pct
     if pct and pct >= cfg["min_drop_percent"]:
@@ -97,26 +109,34 @@ def classify_post(title, cfg):
     return None
 
 
-def scan_feeds(cfg, log):
+def scan_feeds(cfg, log, status):
     finds = []
     for feed in cfg["rss_feeds"]:
         if not feed.get("enabled", True):
             continue
+        st = status.setdefault(feed["name"], {})
         try:
             items = parse_feed(http_get(feed["url"]))
         except Exception as e:  # one bad feed must not stop the run
             log(f"feed {feed['name']}: {e}")
+            st.update(last_error=str(e)[:200], last_error_at=now_iso())
             continue
+        new_feed = not st.get("ok_at")
+        st.update(ok_at=now_iso(), items=len(items), last_error=None,
+                  sample=[t for t, _, _ in items[:3]])  # helps tune filters
         for title, link, pub in items:
             low = title.lower()
             if not all(r in low for r in feed.get("require", [])):
                 continue
             hit = classify_post(title, cfg)
+            if not hit and feed.get("force_kind"):  # feeds that only list errors
+                hit = (feed["force_kind"], None)
             if not hit:
                 continue
             kind, pct = hit
             pm = PRICE_RE.search(title)
             finds.append({
+                "silent": new_feed,  # first fetch of a newly added feed: record, don't alert
                 "id": "rss:" + link,
                 "kind": kind,
                 "source": feed["name"],
@@ -265,7 +285,8 @@ def run(dry_run=False, log=print):
     topic = os.environ.get("NTFY_TOPIC", "").strip()
     server = os.environ.get("NTFY_SERVER", "https://ntfy.sh").strip()
 
-    finds = scan_feeds(cfg, log)
+    status = load_json(FEEDS, {})
+    finds = scan_feeds(cfg, log, status)
     if key:
         finds += scan_keepa_deals(cfg, key, log)
         finds += scan_watchlist(cfg, key, log)
@@ -294,11 +315,14 @@ def run(dry_run=False, log=print):
         f["found"] = stamp
 
     max_push = cfg.get("max_pushes_per_run", 8)
+    loud = [f for f in new if not f.pop("silent", False)]
     if first_run:
         log(f"first run: recording {len(new)} existing posts without alerting")
     elif topic and not dry_run:
-        for f in new[:max_push]:
+        for f in loud[:max_push]:
             push(f, topic, server, log)
+    if len(loud) < len(new):
+        log(f"{len(new) - len(loud)} posts from newly added feeds recorded without alerting")
     for f in new:
         pct = f"-{f['drop']}% " if f.get("drop") else ""
         log(f"NEW [{f['kind']}] {pct}{f['title'][:90]}")
@@ -308,6 +332,7 @@ def run(dry_run=False, log=print):
         deals = (new + board.get("deals", []))[: cfg.get("keep_on_dashboard", 200)]
         save_json(OUT, {"updated": stamp, "sources": source_status(cfg, key), "deals": deals})
         save_json(SEEN, seen)
+        save_json(FEEDS, status)
     log(f"done: {len(finds)} matches, {len(new)} new")
     return new
 

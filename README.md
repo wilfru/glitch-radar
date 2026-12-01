@@ -14,10 +14,14 @@ GitHub Actions (every 15 min)          your iPhone
 
 | Source | Cost | What it catches |
 |---|---|---|
-| RedFlagDeals Hot Deals RSS | free | Amazon posts mentioning a price error or glitch, or ≥70% off |
-| r/PriceErrors RSS | free | Same filter (mostly US posts) |
-| Keepa deals API | paid Keepa API plan | Any Amazon.ca product now ≥70% under its 30-day average; ≥85% is flagged as a possible error |
-| Your watchlist | uses Keepa | Specific products that hit your target price or drop sharply |
+| RedFlagDeals Hot Deals | free | Amazon.ca posts mentioning a price error, or 70%+ off |
+| camelcamelcamel CA top drops | free | Amazon.ca's biggest daily price drops |
+| Slickdeals price-mistake search | free | Posts flagged as price mistakes (US) |
+| Slickdeals frontpage, 9to5Toys | free | Amazon.com deals 70%+ off (US) |
+| MobileSyrup, iPhone in Canada, BargainMoose, SmartCanucks | free | Canadian Amazon deals 70%+ off |
+| Keepa (optional) | paid API plan | Any Amazon.ca product far below its 30-day average |
+
+Each scan records whether every feed worked in `data/feeds.json`. A feed's first successful read is saved without alerts, so adding a feed never floods your phone with old posts. Reddit feeds are off because Reddit blocks GitHub's servers.
 
 The free sources alone work. Keepa is what catches errors *before* people post about them.
 

@@ -37,6 +37,71 @@
       "enabled": true
     },
     {
+      "name": "camelcamelcamel CA top drops",
+      "url": "https://ca.camelcamelcamel.com/top_drops/feed",
+      "require": [],
+      "enabled": true,
+      "note": "Amazon.ca's biggest price drops of the day, tracked by camelcamelcamel"
+    },
+    {
+      "name": "Slickdeals price mistakes",
+      "url": "https://slickdeals.net/newsearch.php?q=price+mistake&searcharea=deals&searchin=first&rss=1",
+      "require": [],
+      "enabled": true,
+      "note": "US site; posts whose title says price mistake",
+      "force_kind": "glitch"
+    },
+    {
+      "name": "Slickdeals frontpage",
+      "url": "https://slickdeals.net/newsearch.php?mode=frontpage&searcharea=deals&searchin=first&rss=1",
+      "require": [
+        "amazon"
+      ],
+      "enabled": true,
+      "note": "US site, Amazon.com"
+    },
+    {
+      "name": "MobileSyrup deals",
+      "url": "https://mobilesyrup.com/category/deals/feed/",
+      "require": [
+        "amazon"
+      ],
+      "enabled": true
+    },
+    {
+      "name": "iPhone in Canada deals",
+      "url": "https://www.iphoneincanada.ca/category/deals/feed/",
+      "require": [
+        "amazon"
+      ],
+      "enabled": true
+    },
+    {
+      "name": "BargainMoose",
+      "url": "https://www.bargainmoose.ca/feed",
+      "require": [
+        "amazon"
+      ],
+      "enabled": true
+    },
+    {
+      "name": "SmartCanucks",
+      "url": "https://smartcanucks.ca/feed/",
+      "require": [
+        "amazon"
+      ],
+      "enabled": true
+    },
+    {
+      "name": "9to5Toys",
+      "url": "https://9to5toys.com/feed/",
+      "require": [
+        "amazon"
+      ],
+      "enabled": true,
+      "note": "US site, Amazon.com"
+    },
+    {
       "name": "r/PriceErrors",
       "url": "https://old.reddit.com/r/PriceErrors/new/.rss",
       "require": [

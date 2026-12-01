@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: "*/15 * * * *"   # every 15 minutes (GitHub may delay runs a few minutes)
   workflow_dispatch: {}       # "Run workflow" button for a manual scan
+  push:                       # rescan right away when the scanner or its settings change
+    branches: [main]
+    paths: ["scanner/**", ".github/workflows/scan.yml"]
 
 permissions:
   contents: write
