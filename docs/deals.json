@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T21:58:20Z",
+  "updated": "2026-12-02T17:21:10Z",
   "sources": [
     "RedFlagDeals Hot Deals",
     "camelcamelcamel CA top drops",
@@ -9,5 +9,30 @@
     "SmartCanucks",
     "9to5Toys"
   ],
-  "deals": []
+  "deals": [
+    {
+      "id": "rss:https://b.dam-img.rfdcontent.com/cms/012/182/395/1200x1200_smart_fit.jpg",
+      "kind": "glitch",
+      "source": "RedFlagDeals Hot Deals",
+      "title": "[Amazon.ca] [Black Friday] Hasbro Betrayal at The House on The Hill 3rd Edition $47.24 | Pennywise Expansion $13.84 | Comic Hunters $11.38",
+      "url": "https://b.dam-img.rfdcontent.com/cms/012/182/395/1200x1200_smart_fit.jpg",
+      "price": 47.24,
+      "avg": null,
+      "drop": null,
+      "posted": "2026-11-27T11:21:18-05:00",
+      "found": "2026-12-02T17:21:10Z"
+    },
+    {
+      "id": "rss:https://d.dam-img.rfdcontent.com/cms/012/188/067/1200x1200_smart_fit.jpg",
+      "kind": "drop",
+      "source": "RedFlagDeals Hot Deals",
+      "title": "[Amazon.ca] Zilla Reptile Terrarium Heavy Duty Screen Clips 2-pk $3.09 (-83%)",
+      "url": "https://d.dam-img.rfdcontent.com/cms/012/188/067/1200x1200_smart_fit.jpg",
+      "price": 3.09,
+      "avg": null,
+      "drop": 83,
+      "posted": "2026-12-02T10:29:09-05:00",
+      "found": "2026-12-02T17:21:10Z"
+    }
+  ]
 }
