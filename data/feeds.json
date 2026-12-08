@@ -1,36 +1,36 @@
 {
   "RedFlagDeals Hot Deals": {
-    "ok_at": "2026-12-08T04:51:47Z",
+    "ok_at": "2026-12-08T16:12:41Z",
     "items": 15,
     "last_error": null,
     "sample": [
-      "[Amazon.ca] Bosch 5 inch ROS20VSC orbital sander $76",
-      "[Amazon.ca] Cordless Air Duster for $37.99 (29% off)",
-      "[Amazon.ca] LEGO Pokémon Venusaur, Charizard and Blastoise 72153 - $719.99"
+      "[Beneva] Warm? - Roadside Assistance 3$ a month for new and existing. Beneva clients.Free for some",
+      "[Amazon.ca] https://www.amazon.ca/dp/B0768H6PS9",
+      "[Costco] Brick Shop Hot Wheels '71 Lamborghini Miura P400 SV 1523 pcs $99.99"
     ]
   },
   "camelcamelcamel CA top drops": {
-    "ok_at": "2026-12-08T04:51:47Z",
+    "ok_at": "2026-12-08T16:12:41Z",
     "items": 20,
     "last_error": null,
     "sample": [
-      "SanDisk Extreme 32GB microSD Card - down 28.07% ($10.55) to $27.04 from $37.59",
-      "Kwikset Prague Non-Functioning...Black with Microban Protection - down 7.31% ($15.10) to $191.58 from $206.68",
-      "Owala FreeSip Sway Insulated S...A Free, Leak Proof, Foggy Tide - down 5.30% ($2.82) to $50.36 from $53.18"
+      "Swingline GBC SelfSeal No Mist...5 Per Pack, Glossy, 6447406563 - down 17.73% ($2.55) to $11.83 from $14.38",
+      "Globe Electric 60000024 12W LE...ont Porch Décor, Wall Lighting - down 18.88% ($14.59) to $62.70 from $77.29",
+      "Gorgeously Me! - down 5.88% ($1.46) to $23.36 from $24.82"
     ]
   },
   "Slickdeals frontpage": {
-    "ok_at": "2026-12-08T04:51:48Z",
+    "ok_at": "2026-12-08T16:12:41Z",
     "items": 25,
     "last_error": null,
     "sample": [
-      "13.5-Oz Garnier Micellar Water Facial Cleanser & Makeup Remover w/ Hyaluronic Acid $5.55 w/ S&S",
-      "1-Gallon Oil Eater Original Professional Cleaner & Degreaser $5.80",
-      "8.6-Oz Pepperidge Farm Montauk Soft Baked Cookies (Milk Chocolate) $2.80 w/ S&S"
+      "3-Port wegear 100W USB-C Foldable GaN Wall Charger Block (2x USB-C, 1x USB-A) $16",
+      "AIRHAS Men’s Zero-Drop Barefoot Shoes w/ Roomy Toe Box (Various) $24",
+      "WENTTUO Men’s Sherpa-Lined Plaid Flannel Hooded Jacket (Various) $17"
     ]
   },
   "iPhone in Canada deals": {
-    "ok_at": "2026-12-08T04:51:48Z",
+    "ok_at": "2026-12-08T16:12:42Z",
     "items": 10,
     "last_error": null,
     "sample": [
@@ -40,33 +40,33 @@
     ]
   },
   "SmartCanucks": {
-    "ok_at": "2026-12-08T04:51:48Z",
+    "ok_at": "2026-12-08T16:12:42Z",
     "items": 20,
     "last_error": null,
     "sample": [
-      "Real Canadian Superstore Ontario Flyer Deals December 10th – 16th",
-      "Freshco Ontario Flyer Deals December 10th – 16th",
-      "No Frills Ontario: Maple Leaf or Schneiders Bacon $2.99 + Catelli Pasta Sauce 98 Cents December 10th -13th + More"
+      "Crocs Canada: Save an Extra 30% off Select Styles",
+      "Home Hardware Canada Bring the Holidays Home Event Sale:  Save up to 30% on Select Items",
+      "Roots Canada: Save 40% on Knits + Sale up to 50% off"
     ]
   },
   "9to5Toys": {
-    "ok_at": "2026-12-08T04:51:48Z",
+    "ok_at": "2026-12-08T16:12:42Z",
     "items": 50,
     "last_error": null,
     "sample": [
-      "Wild AirPods deals live this week: Pro 3 $100 off all-time low, AirPods 5 now just $89, more",
-      "Apple Watch Series 12 drops back to Black Friday all-time low at $100 off, deals from $299",
-      "Cyber Week Green Deals hub: EVs, power stations, tools, appliances, more [Updated, ending tonight]"
+      "EcoFlow Xmas Holiday Sale drops TITAN Classic 500W solar bundle + FREE Power Hat to $2,849 low ($1,378 off), more from $229",
+      "Galaxy Z Fold 8 up to a massive $600+ off today (Best Buy ‘excellent’ open-box), more",
+      "Nintendo Donkey Kong Mine Cart Diorama for $18 (Save 40%)"
     ]
   },
   "MobileSyrup": {
-    "ok_at": "2026-12-08T04:51:48Z",
+    "ok_at": "2026-12-08T16:12:41Z",
     "items": 20,
     "last_error": null,
     "sample": [
+      "LG hit by cyberattack, pauses global battery production",
       "Ubisoft, Nintendo team up for Toronto event this weekend",
-      "Rogers could pay millions more as watchdog appeals ‘deceptive’ ad penalty",
-      "DoorDash security breach exposed 274 million email addresses"
+      "Rogers could pay millions more as watchdog appeals ‘deceptive’ ad penalty"
     ]
   }
 }
