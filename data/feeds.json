@@ -1,36 +1,36 @@
 {
   "RedFlagDeals Hot Deals": {
-    "ok_at": "2026-12-16T15:47:57Z",
+    "ok_at": "2026-12-16T22:53:15Z",
     "items": 15,
     "last_error": null,
     "sample": [
-      "[Amazon.ca] Cordless Car Vacuum Cleaner -  $26.24 - Was $99",
-      "[Costco] Meta Adventurer AI Smart Glasses with Meta AI $289.99 (online OOS, Warehouse only)",
-      "[Costco] Level Ground Organic Espresso Whole Bean Coffee, 2 × 907g - $49.99"
+      "[Google Play] Google Play Store for Android, Balatro, 40% off - $7.79.",
+      "[Google Play] Google Play Store for Android: Star Wars Knights of the Old Republic 1 and 2, 60% off - $5.60",
+      "[Redwireless] Pixel 11 Pro - 256GB, $55/month, financing"
     ]
   },
   "camelcamelcamel CA top drops": {
-    "ok_at": "2026-12-16T15:47:57Z",
+    "ok_at": "2026-12-16T22:53:15Z",
     "items": 20,
     "last_error": null,
     "sample": [
-      "Safavieh Carousel Kids Collect...Rug, 3' 3\" x 5' 3\", Ivory/Pink - down 45.46% ($80.00) to $95.99 from $175.99",
-      "Swiss Madison Aquatique 60 X 3...tegral Left Hand Seat in White - down 14.40% ($171.38) to $1,018.61 from $1,189.99",
-      "Low Odour Aerosol, Gloss Lady Bug, (396707), 312 g - down 13.48% ($2.02) to $12.97 from $14.99"
+      "BLANCO, Polished Chrome 402298... Kitchen Soap Dispenser, 10 oz - down 23.56% ($32.11) to $104.16 from $136.27",
+      "Official Fourth Wing Journal: ...Thing Edition with Lined Pages - down 26.45% ($8.54) to $23.75 from $32.29",
+      "A Woman of No Importance: The ...py Who Helped Win World War II - down 5.84% ($1.33) to $21.44 from $22.77"
     ]
   },
   "Slickdeals frontpage": {
-    "ok_at": "2026-12-16T15:47:58Z",
+    "ok_at": "2026-12-16T22:53:16Z",
     "items": 25,
     "last_error": null,
     "sample": [
-      "10-Pk 1-Oz Nilla Wafers Mini Vanilla Wafer Cookies $2.55 w/ S&S",
-      "3-lbs. Dr Teal's Epsom Salt Magnesium Soak (Snowy Night) $4.10 w/ S&S",
-      "49\" Samsung Odyssey G91SD Dual QHD 5120x1440 144Hz Curved OLED Monitor $750 + Free S&H"
+      "Dearfoams Cozy Comfort Men's Quilted Vamp Slipper (various) from $7",
+      "Pixar Men's Toy Story \"One Last Rodeo\" Graphic Hoodie (Various Sizes) $9.90",
+      "AMD Ryzen 5 9600X + GIGABYTE B650M AORUS Elite AX ICE + TG 16GB DDR5-6000 + ASRock 750W PSU $470 + Free S&H"
     ]
   },
   "iPhone in Canada deals": {
-    "ok_at": "2026-12-16T15:47:58Z",
+    "ok_at": "2026-12-16T22:53:16Z",
     "items": 10,
     "last_error": null,
     "sample": [
@@ -40,33 +40,33 @@
     ]
   },
   "SmartCanucks": {
-    "ok_at": "2026-12-16T15:47:58Z",
+    "ok_at": "2026-12-16T22:53:16Z",
     "items": 20,
     "last_error": null,
     "sample": [
+      "Amazon.ca Canada The Gift Card Shop Deals: Save 15%-20% Off Various Gift Cards",
       "Jysk Canada: Boxing Day Sale up to 60% off",
-      "Just Golf Stuff Canada: Holiday Season Sale up to 75% off",
-      "Joe Fresh Canada: 25% off Sleepwear + December Clearance up to 50% Off + More"
+      "Just Golf Stuff Canada: Holiday Season Sale up to 75% off"
     ]
   },
   "9to5Toys": {
-    "ok_at": "2026-12-16T15:47:59Z",
+    "ok_at": "2026-12-16T22:53:16Z",
     "items": 50,
     "last_error": null,
     "sample": [
-      "Aqara’s W200 Smart Thermostat with Apple Adaptive Temperature tech back to all-time low (25% off)",
-      "Mid-week iOS app deals and freebies: Star Wars, Descenders, Curse of Issyos, more",
-      "Legend of Zelda: Ocarina of Time holiday discount now live from $55 for Prime members"
+      "Bluetti’s 2026 Elite 100 Mini 1,005Wh power station hits new $379 low with exclusive holiday savings",
+      "JBL speakers, headphones, more up to 57% off: 2026 PartyBox 330 speaker at $550 ($80 off), others from $20",
+      "Most affordable current-gen Apple Watch still shipping for Christmas from $179 (All-time low)"
     ]
   },
   "MobileSyrup": {
-    "ok_at": "2026-12-16T15:47:58Z",
+    "ok_at": "2026-12-16T22:53:16Z",
     "items": 20,
     "last_error": null,
     "sample": [
-      "Canada’s free AI training course received a mixed reception",
-      "Epic Games exec says AI could make a game like GTA VI in just a few months",
-      "Crave Premium 50% off for your first month"
+      "McGill report calls on Canada to do more to combat disinformation",
+      "AI excels at finding people’s secrets, from addresses to affairs",
+      "Customer sues Rogers after protection plan difficulties"
     ]
   }
 }
