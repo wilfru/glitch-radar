@@ -1,36 +1,36 @@
 {
   "RedFlagDeals Hot Deals": {
-    "ok_at": "2026-12-17T09:35:56Z",
+    "ok_at": "2026-12-17T16:04:27Z",
     "items": 15,
     "last_error": null,
     "sample": [
-      "[Amazon.ca] ASUS Chromebook CM34 Flip Laptop, 14&quot; WUXGA AMD Ryzen 5 7520C 256GB SSD, 8GB RAM, on sale $599($894)",
-      "[Amazon.ca] ASUS Vivobook Laptop, 17.3” FHD , Intel Core 5 120U, 16GB RAM, 512GB SSD on sale $899($1049.99)",
-      "[Amazon.ca] Philips Sonicare 4100 Rechargeable Electric Toothbrush, 1 Brush Head,  on sale $49.95($84.99)"
+      "[Google Play] Google Play Store, Monopoly game, half off, $3.50",
+      "[Public Mobile] Public Mobile Boxing Day Deals 2026",
+      "[Amazon.ca] Flying Krypto Hovering Superdog $4"
     ]
   },
   "camelcamelcamel CA top drops": {
-    "ok_at": "2026-12-17T09:35:56Z",
+    "ok_at": "2026-12-17T16:04:27Z",
     "items": 20,
     "last_error": null,
     "sample": [
-      "MSI Gaming Gear Bundle FRIEREN...wer, Optical Sensor, 26000 DPI - down 9.64% ($23.28) to $218.17 from $241.45",
-      "NEEWER 31.5\"/80cm Motorized Ca...a Slider with App Control, ER1 - down 10.74% ($39.30) to $326.69 from $365.99",
-      "Neopets – Mega Mini Games Collection - Playstation 5 - down 7.49% ($3.37) to $41.62 from $44.99"
+      "All-New Hawkeye [Marvel Renown] - down 20.00% ($6.25) to $25.00 from $31.25",
+      "Emile Henry Mini Baguettes Baker, 5 Loaves, Charcoal - down 22.72% ($34.69) to $117.99 from $152.68",
+      "Cricut Joy Xtra + Sticker Starter Kit - down 8.67% ($31.13) to $327.87 from $359.00"
     ]
   },
   "Slickdeals frontpage": {
-    "ok_at": "2026-12-17T09:35:57Z",
+    "ok_at": "2026-12-17T16:04:28Z",
     "items": 25,
     "last_error": null,
     "sample": [
-      "Hot Wheels Monster Trucks Oversized 1:24 Scale Die-Cast Toy Truck (Great Bite) $8",
-      "Walgreens Photo Offer: 5-Ct 4\"x6\" Walgreens Custom Photo Prints (Glossy/Matte) Free to Claim + Free Same-Day Pickup Only",
-      "The Room: Game Series (Android Game App): The Room Two $0.50, The Room $0.30 & More"
+      "Acer Nitro 85 Desktop: Ryzen 7 8700F, RTX 5070, 16GB DDR5, 1TB SSD $1599 + Free S&H",
+      "3-Port wegear 100W USB-C Foldable GaN Wall Charger Block (2x USB-C, 1x USB-A) $16 + Free S&H",
+      "Waterdrop M6SL Mineral Reverse Osmosis Countertop Water Filter w/ Glass Pitcher $236.55 + Free S&H"
     ]
   },
   "iPhone in Canada deals": {
-    "ok_at": "2026-12-17T09:35:57Z",
+    "ok_at": "2026-12-17T16:04:28Z",
     "items": 10,
     "last_error": null,
     "sample": [
@@ -40,33 +40,33 @@
     ]
   },
   "SmartCanucks": {
-    "ok_at": "2026-12-17T09:35:57Z",
+    "ok_at": "2026-12-17T16:04:28Z",
     "items": 20,
     "last_error": null,
     "sample": [
-      "Real Canadian Superstore Ontario: Free Life at Home Ceramic Tumblers for the First 150 Customers Dec 17th – 19th + More",
-      "Amazon.ca Canada The Gift Card Shop Deals: Save 15%-20% Off Various Gift Cards",
-      "Jysk Canada: Boxing Day Sale up to 60% off"
+      "Costco Canada Early Boxing Day Event Sale: Great Savings on Appliances, Clothing and More",
+      "Lululemon Canada We Made Too Much Sales: Get Dance Studio Mid-Rise Jogger for $49 + FREE Shipping",
+      "Amazon Canada Deals: Save 44% on RockDove Men’s Memory Foam House Shoes Closed Back Slippers Terry Lining, Using Promo Code + More Offers"
     ]
   },
   "9to5Toys": {
-    "ok_at": "2026-12-17T09:35:57Z",
+    "ok_at": "2026-12-17T16:04:28Z",
     "items": 50,
     "last_error": null,
     "sample": [
-      "EGO’s 8-inch cordless auger is ready for winter ice fishing + spring landscaping at a $449 2026 low ($210 off)",
-      "Bluetti’s 2026 Elite 100 Mini 1,005Wh power station hits new $379 low with exclusive holiday savings",
-      "JBL speakers, headphones, more up to 57% off: 2026 PartyBox 330 speaker at $550 ($80 off), others from $20"
+      "Amazon announces massive Super Saturday last-minute holiday sale",
+      "Velotric offers $285 Christmas savings on its 2026 Discover 3 smart commuter e-bike at $1,949, more",
+      "Worx’s 12A 7.5-inch electric lawn edger just hit a new $40 low at Amazon (Reg. $126)"
     ]
   },
   "MobileSyrup": {
-    "ok_at": "2026-12-17T09:35:57Z",
+    "ok_at": "2026-12-17T16:04:28Z",
     "items": 20,
     "last_error": null,
     "sample": [
-      "McGill report calls on Canada to do more to combat disinformation",
-      "AI excels at finding people’s secrets, from addresses to affairs",
-      "Customer sues Rogers after protection plan difficulties"
+      "Google Search locks some results behind sign in prompt",
+      "Canadians just got a new app to stream sports on their PlayStation",
+      "McGill report calls on Canada to do more to combat disinformation"
     ]
   }
 }
