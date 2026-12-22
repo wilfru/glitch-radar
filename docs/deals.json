@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T17:29:07Z",
+  "updated": "2026-12-22T22:21:28Z",
   "sources": [
     "RedFlagDeals Hot Deals",
     "camelcamelcamel CA top drops",
@@ -10,6 +10,18 @@
     "9to5Toys"
   ],
   "deals": [
+    {
+      "id": "rss:https://ca.camelcamelcamel.com/product/B0GJG23216",
+      "kind": "drop",
+      "source": "camelcamelcamel CA top drops",
+      "title": "The Time Vortex [Blu-ray] - down 70.50% ($18.16) to $7.60 from $25.76",
+      "url": "https://ca.camelcamelcamel.com/product/B0GJG23216",
+      "price": 18.16,
+      "avg": null,
+      "drop": 70,
+      "posted": "Tue, 22 Dec 2026 10:41:24 PST",
+      "found": "2026-12-22T22:21:28Z"
+    },
     {
       "id": "rss:https://a.dam-img.rfdcontent.com/cms/012/205/350/1200x1200_smart_fit.jpg",
       "kind": "drop",
