@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T21:36:07Z",
+  "updated": "2026-12-24T01:55:28Z",
   "sources": [
     "RedFlagDeals Hot Deals",
     "camelcamelcamel CA top drops",
@@ -10,6 +10,18 @@
     "9to5Toys"
   ],
   "deals": [
+    {
+      "id": "rss:https://slickdeals.net/f/20571684-amazon-fresh-80-off-at-checkout-50-off-and-20-on-health-beauty-supplements-pet-etc?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "kind": "drop",
+      "source": "Slickdeals frontpage",
+      "title": "Select Locations: Amazon Fresh: Select Healthcare Products & More 80% Off + Free Delivery on $100+",
+      "url": "https://slickdeals.net/f/20571684-amazon-fresh-80-off-at-checkout-50-off-and-20-on-health-beauty-supplements-pet-etc?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "price": 100.0,
+      "avg": null,
+      "drop": 80,
+      "posted": "Thu, 24 Dec 2026 00:40:47 +0000",
+      "found": "2026-12-24T01:55:28Z"
+    },
     {
       "id": "rss:https://ca.camelcamelcamel.com/product/B0GJG23216",
       "kind": "drop",
