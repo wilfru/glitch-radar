@@ -1,37 +1,37 @@
 {
   "RedFlagDeals Hot Deals": {
-    "ok_at": "2026-12-25T15:27:45Z",
+    "ok_at": "2026-12-25T20:46:32Z",
     "items": 15,
     "last_error": null,
     "sample": [
-      "[Best Buy] [Best Buy / Amazon] Ergobaby Metro 3 Compact Travel Stroller – $349.99 (Reg. $468.99) – Boxing Day",
-      "[HP] HP Travel 25 Liter 15.6 Iron Gray Laptop Backpack ($20, ATL?)",
-      "[Visions Electronics] Escape High Definition Wireless Hands-Free Headphones - Black (BT4055)"
+      "[Rogers] YMMV: Targeted MyRogers Plan Change Offer - $35/mo BYOD 100GB 5G+ Data (After Auto-Pay)",
+      "[Costco] In-Store: YARD FORCE 26-inch Dual-Stage Gas Snow Blower, with Heated Handles, $599.99",
+      "[Visions Electronics] Denon 7.2 Ch 8K AV Home Theatre Receiver (AVRX1800H-OPENBOX) Front left and right pre-outs $698"
     ]
   },
   "camelcamelcamel CA top drops": {
     "ok_at": "2026-12-25T15:27:45Z",
     "items": 20,
-    "last_error": null,
+    "last_error": "HTTP Error 403: Forbidden",
     "sample": [
       "Seachoice Hidden Boat Horn, AB...tandard, Stainless Steel Cover - down 29.65% ($20.44) to $48.50 from $68.94",
       "Moen T2903NH Gibson PosiTemp O...erhead, Valve Required, Chrome - down 17.30% ($19.92) to $95.20 from $115.12",
       "Jax 56 in. Brushed Nickel Ceiling Fan with Remote Control - down 17.37% ($31.09) to $147.90 from $178.99"
     ],
-    "last_error_at": "2026-12-25T07:54:16Z"
+    "last_error_at": "2026-12-25T20:46:32Z"
   },
   "Slickdeals frontpage": {
-    "ok_at": "2026-12-25T15:27:45Z",
+    "ok_at": "2026-12-25T20:46:33Z",
     "items": 25,
     "last_error": null,
     "sample": [
-      "Clive Barker's Hellraiser: Revival (PS5 or Xbox X) $30",
-      "Costco Members: 3-Pc Pyrex Durable Tempered Glass Measuring Cup Set $14 + Free S&H",
-      "GE Profile Opal Nugget Rapid Ice Maker (Stainless Steel Black) $330 + Free S&H"
+      "Wolverine Extra 50% Off Sitewide: Men's DuraShocks SR 6\" Boots (Peanut) $40 & More + Free S&H on $99+",
+      "LongBay Men's Memory Foam Indoor Slippers (Various) $10",
+      "2-Pk wegear 30W USB-C/USB-A Wall Chargers w/ Foldable Plug & USB-C Cables (Black) $9.50"
     ]
   },
   "iPhone in Canada deals": {
-    "ok_at": "2026-12-25T15:27:46Z",
+    "ok_at": "2026-12-25T20:46:33Z",
     "items": 10,
     "last_error": null,
     "sample": [
@@ -41,17 +41,17 @@
     ]
   },
   "SmartCanucks": {
-    "ok_at": "2026-12-25T15:27:46Z",
+    "ok_at": "2026-12-25T20:46:33Z",
     "items": 20,
     "last_error": null,
     "sample": [
-      "Lululemon Canada Boxing Day Sale 2026: Save up to 50%",
-      "West Elm Canada Boxing Day Sale & Deals 2026: Save up to 60%",
-      "American Eagle & Aerie Canada: Get a Free $25 eGift Card When You Spend $100 on Gift Cards + Clearance up to 71% off + More"
+      "SAXX Underwear Canada Boxing Day Sale & Deals 2026: Save up to 50%",
+      "Staples Canada Boxing Day Sale & Deals 2026: Save up to 50% on Laptops, Printers, Headphones, and More",
+      "Rona Canada Boxing Day Sale & Deals 2026: Boxing Week Year End Sale up to 40% off + up to 50% off Tools + More"
     ]
   },
   "9to5Toys": {
-    "ok_at": "2026-12-25T15:27:46Z",
+    "ok_at": "2026-12-25T20:46:33Z",
     "items": 50,
     "last_error": null,
     "sample": [
@@ -61,7 +61,7 @@
     ]
   },
   "MobileSyrup": {
-    "ok_at": "2026-12-25T15:27:45Z",
+    "ok_at": "2026-12-25T20:46:33Z",
     "items": 20,
     "last_error": null,
     "sample": [
