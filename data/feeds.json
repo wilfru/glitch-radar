@@ -1,36 +1,37 @@
 {
   "RedFlagDeals Hot Deals": {
-    "ok_at": "2026-12-24T21:00:23Z",
+    "ok_at": "2026-12-25T01:19:36Z",
     "items": 15,
     "last_error": null,
     "sample": [
-      "[www.starlink.com] Starlink Mini w/ Car Adapter &amp; 2 Months $75",
-      "[Newegg] SanDisk Extreme Plus 512GB microSDXC UHS-1 Card With Adapter ($99.99 + $10 off)",
-      "[Amazon.ca] The North Face Women's ThermoBall Traction Mule V - $65.98+ (Reg. $95)"
+      "[Amazon.ca] eufy Security eufyCam C37, Wireless Outdoor Security Camera, No Monthly feww on sale $89.98($129.99)",
+      "[Amazon.ca] Sennheiser HD 599SE Open-Back Wired Audiophile Headphones, on sale $149.95($329.95)",
+      "[Amazon.ca] Duracell Coppertop AA Batteries, 24 Count, 12-Year Shelf Life, Alkaline on sale $17.99($25.99)"
     ]
   },
   "camelcamelcamel CA top drops": {
     "ok_at": "2026-12-24T21:00:23Z",
     "items": 20,
-    "last_error": null,
+    "last_error": "HTTP Error 403: Forbidden",
     "sample": [
       "Tár [4K UHD + Blu-ray + Digital] - down 6.76% ($2.61) to $35.99 from $38.60",
       "Lian Li UNI Fan SL-Infinity 12...ngle Pack-White-UF-RSLIN120-1W - down 22.01% ($8.58) to $30.41 from $38.99",
       "Canal Toys Studio Creator Vide...en and Tripod with Phone Mount - down 38.26% ($24.78) to $39.99 from $64.77"
-    ]
+    ],
+    "last_error_at": "2026-12-25T01:19:36Z"
   },
   "Slickdeals frontpage": {
-    "ok_at": "2026-12-24T21:00:23Z",
+    "ok_at": "2026-12-25T01:19:36Z",
     "items": 25,
     "last_error": null,
     "sample": [
-      "Kobalt 24V MAX 4Ah Extended Run Lithium-ion Battery $29 + Free S&H",
-      "12-Pk 16-Oz BodyArmor Zero Sugar Electrolyte Drink (Fruit Punch) $5.70 w/ S&S",
-      "18-Oz Aveeno Skin Relief Moisturizing Lotion (Fragrance-Free) $3.10 w/ S&S"
+      "RoomDarkning Blackout Room Divider Curtains (from 100\" x 84\") from $26.70 + Free S&H",
+      "NBA Men's Oversized Pullover Hoodie (Sizes XS-5XB) from $12.70",
+      "Select Accts: 100-Ct Nature Made Zinc 30 mg Tablets 2 for $3.60 w/ S&S"
     ]
   },
   "iPhone in Canada deals": {
-    "ok_at": "2026-12-24T21:00:23Z",
+    "ok_at": "2026-12-25T01:19:37Z",
     "items": 10,
     "last_error": null,
     "sample": [
@@ -40,17 +41,17 @@
     ]
   },
   "SmartCanucks": {
-    "ok_at": "2026-12-24T21:00:23Z",
+    "ok_at": "2026-12-25T01:19:37Z",
     "items": 20,
     "last_error": null,
     "sample": [
+      "West Elm Canada Boxing Day Sale & Deals 2026: Save up to 60%",
       "American Eagle & Aerie Canada: Get a Free $25 eGift Card When You Spend $100 on Gift Cards + Clearance up to 71% off + More",
-      "Zwilling Canada Canada Boxing Week Sale & Deals 2026: Staub 3.7L Dutch Oven From $199.99 + Clearance up to 70% off + More",
-      "La Vie En Rose Canada Boxing Week Sale 2026: 2 for 1 Regular Priced Items + Extra 50% off Sale"
+      "Zwilling Canada Canada Boxing Week Sale & Deals 2026: Staub 3.7L Dutch Oven From $199.99 + Clearance up to 70% off + More"
     ]
   },
   "9to5Toys": {
-    "ok_at": "2026-12-24T21:00:23Z",
+    "ok_at": "2026-12-25T01:19:37Z",
     "items": 50,
     "last_error": null,
     "sample": [
@@ -60,13 +61,13 @@
     ]
   },
   "MobileSyrup": {
-    "ok_at": "2026-12-24T21:00:23Z",
+    "ok_at": "2026-12-25T01:19:37Z",
     "items": 20,
     "last_error": null,
     "sample": [
-      "Bell Boxing Week: $1/mo iPhones, Galaxies, and more",
-      "Fido Boxing Week deals: $5 Motorola Edge, $20 Pixel 11",
-      "Rogers Boxing Week: $0 iPhone 17, Galaxy S26"
+      "Boxing Week 2026 deal roundup",
+      "Virgin Plus Boxing Week deal: $1 Ahlo 2, $20 Pixel 11",
+      "Bell Boxing Week: $1/mo iPhones, Galaxies, and more"
     ]
   }
 }
