@@ -1,37 +1,37 @@
 {
   "RedFlagDeals Hot Deals": {
-    "ok_at": "2026-12-25T07:54:16Z",
+    "ok_at": "2026-12-25T15:27:45Z",
     "items": 15,
     "last_error": null,
     "sample": [
-      "Proton VPN Holiday Deal: 2-Year Plus Plan for $3.74/mo ($71.76 - Save 70%)",
-      "[Best Buy] [Best Buy] BLACK+DECKER 12-Cup Programmable Drip Coffee Maker with Glass Carafe (CM1331BSC-1) - $29.99",
-      "[Amazon.ca] Philips i9000 Prestige Ultra Electric Shaver (Dark Slate with Travel Case, XP9402/31) – $279.95 (30% off, reg. $399.99)"
+      "[Best Buy] [Best Buy / Amazon] Ergobaby Metro 3 Compact Travel Stroller – $349.99 (Reg. $468.99) – Boxing Day",
+      "[HP] HP Travel 25 Liter 15.6 Iron Gray Laptop Backpack ($20, ATL?)",
+      "[Visions Electronics] Escape High Definition Wireless Hands-Free Headphones - Black (BT4055)"
     ]
   },
   "camelcamelcamel CA top drops": {
-    "ok_at": "2026-12-24T21:00:23Z",
+    "ok_at": "2026-12-25T15:27:45Z",
     "items": 20,
-    "last_error": "HTTP Error 403: Forbidden",
+    "last_error": null,
     "sample": [
-      "Tár [4K UHD + Blu-ray + Digital] - down 6.76% ($2.61) to $35.99 from $38.60",
-      "Lian Li UNI Fan SL-Infinity 12...ngle Pack-White-UF-RSLIN120-1W - down 22.01% ($8.58) to $30.41 from $38.99",
-      "Canal Toys Studio Creator Vide...en and Tripod with Phone Mount - down 38.26% ($24.78) to $39.99 from $64.77"
+      "Seachoice Hidden Boat Horn, AB...tandard, Stainless Steel Cover - down 29.65% ($20.44) to $48.50 from $68.94",
+      "Moen T2903NH Gibson PosiTemp O...erhead, Valve Required, Chrome - down 17.30% ($19.92) to $95.20 from $115.12",
+      "Jax 56 in. Brushed Nickel Ceiling Fan with Remote Control - down 17.37% ($31.09) to $147.90 from $178.99"
     ],
     "last_error_at": "2026-12-25T07:54:16Z"
   },
   "Slickdeals frontpage": {
-    "ok_at": "2026-12-25T07:54:16Z",
+    "ok_at": "2026-12-25T15:27:45Z",
     "items": 25,
     "last_error": null,
     "sample": [
-      "2.2-Lb O'food Gochujang Korean Red Chili Paste (Medium) $8.55 w/ S&S",
-      "Milwaukee M12 Fuel Oscillating Multi-Tool + XC High Output 5.0Ah Battery & Charger $169 + Free S&H",
-      "Citizen Men's Sport Casual 3-Hand Eco-Drive Watch w/ Black Leather Strap $165.25 + Free S&H"
+      "Clive Barker's Hellraiser: Revival (PS5 or Xbox X) $30",
+      "Costco Members: 3-Pc Pyrex Durable Tempered Glass Measuring Cup Set $14 + Free S&H",
+      "GE Profile Opal Nugget Rapid Ice Maker (Stainless Steel Black) $330 + Free S&H"
     ]
   },
   "iPhone in Canada deals": {
-    "ok_at": "2026-12-25T07:54:17Z",
+    "ok_at": "2026-12-25T15:27:46Z",
     "items": 10,
     "last_error": null,
     "sample": [
@@ -41,33 +41,33 @@
     ]
   },
   "SmartCanucks": {
-    "ok_at": "2026-12-25T07:54:17Z",
+    "ok_at": "2026-12-25T15:27:46Z",
     "items": 20,
     "last_error": null,
     "sample": [
+      "Lululemon Canada Boxing Day Sale 2026: Save up to 50%",
       "West Elm Canada Boxing Day Sale & Deals 2026: Save up to 60%",
-      "American Eagle & Aerie Canada: Get a Free $25 eGift Card When You Spend $100 on Gift Cards + Clearance up to 71% off + More",
-      "Zwilling Canada Canada Boxing Week Sale & Deals 2026: Staub 3.7L Dutch Oven From $199.99 + Clearance up to 70% off + More"
+      "American Eagle & Aerie Canada: Get a Free $25 eGift Card When You Spend $100 on Gift Cards + Clearance up to 71% off + More"
     ]
   },
   "9to5Toys": {
-    "ok_at": "2026-12-25T07:54:17Z",
+    "ok_at": "2026-12-25T15:27:46Z",
     "items": 50,
     "last_error": null,
     "sample": [
-      "Best Buy 24 Days of Deals – Last Day: Powerbeats Pro 2 $100 off, 20% off gift cards, more",
-      "Best Buy launches Last-Minute flash sale: Deals ‘Ready in 1 hour’, Christmas delivery, new Doorbusters, more",
-      "Most affordable M5 MacBook Air at $999 Black Friday price (All 4 colors w/ holiday delivery)"
+      "Here’s 225 of the best iOS game deals you can play over the holidays this year",
+      "Amazon launches giant Winter Sale: Last-minute holiday offers, 2027 Must-Haves, Apple, more",
+      "Best Buy launches annual Year-End Sale: Up to 50% off TVs, games, Apple, accessories, more"
     ]
   },
   "MobileSyrup": {
-    "ok_at": "2026-12-25T07:54:16Z",
+    "ok_at": "2026-12-25T15:27:45Z",
     "items": 20,
     "last_error": null,
     "sample": [
+      "Merry Christmas from the MobileSyrup team!",
       "Boxing Week 2026 deal roundup",
-      "Virgin Plus Boxing Week deal: $1 Ahlo 2, $20 Pixel 11",
-      "Bell Boxing Week: $1/mo iPhones, Galaxies, and more"
+      "Virgin Plus Boxing Week deal: $1 Ahlo 2, $20 Pixel 11"
     ]
   }
 }
