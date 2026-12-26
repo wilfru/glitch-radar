@@ -1,37 +1,37 @@
 {
   "RedFlagDeals Hot Deals": {
-    "ok_at": "2026-12-26T18:51:13Z",
-    "items": 15,
+    "ok_at": "2026-12-26T22:37:43Z",
+    "items": 14,
     "last_error": null,
     "sample": [
-      "[London Drugs] GE Calrod Convection Electric Oven - Stainless Steel $79.99",
-      "[Staples] Scott Essential Manual Hard Roll Towel Dispenser - for Purple Core Scott Roll Towels $8.99 (reg. $89.99)",
-      "[PartSource] Partsource 25% off using promo code BOX2026 for reserve online and pickup in-store"
+      "[ebox] ebox ftth 1Gbps $55 mobtly (69) $100 gift card",
+      "[Sporting Life] Arc’teryx women’s Patera Parka 40% off + 15% Rakuten, full size run",
+      "[Ripley's Aquarium] Make your Boxing Day one to remember with 40% off Flex Tickets to Ripley’s Aquarium of Canada"
     ]
   },
   "camelcamelcamel CA top drops": {
-    "ok_at": "2026-12-25T15:27:45Z",
+    "ok_at": "2026-12-26T22:37:43Z",
     "items": 20,
-    "last_error": "HTTP Error 403: Forbidden",
+    "last_error": null,
     "sample": [
-      "Seachoice Hidden Boat Horn, AB...tandard, Stainless Steel Cover - down 29.65% ($20.44) to $48.50 from $68.94",
-      "Moen T2903NH Gibson PosiTemp O...erhead, Valve Required, Chrome - down 17.30% ($19.92) to $95.20 from $115.12",
-      "Jax 56 in. Brushed Nickel Ceiling Fan with Remote Control - down 17.37% ($31.09) to $147.90 from $178.99"
+      "SHA CERLIN Queen Size Lift Up ...c Storage Bed Frame Light Grey - down 10.81% ($40.00) to $329.99 from $369.99",
+      "Fantasia symphonica & Spanish Dances - down 18.69% ($5.63) to $24.49 from $30.12",
+      "Lews Fishing LSCBC1 Speed Cover, Universal, Black - down 11.69% ($2.37) to $17.91 from $20.28"
     ],
     "last_error_at": "2026-12-26T18:51:13Z"
   },
   "Slickdeals frontpage": {
-    "ok_at": "2026-12-26T18:51:13Z",
+    "ok_at": "2026-12-26T22:37:43Z",
     "items": 25,
     "last_error": null,
     "sample": [
-      "54\" DUMOS Indoor Cat Tree Tower (2 Colors) from $37.75 + Free S&H",
-      "75\" x 28\" GVDV 1200D Portable Folding Camping Cot w/ 2-Sided Mattress $39.90 + Free S&H",
-      "100-Ct Holiday Living 25' LED Christmas String Lights (Multicolor, Warm, or Cool) $3.25 + Free S&H"
+      "COZY KISS Soft Dog Couch Cover w/ Plush Faux Fur (various) from $12 + Free S&H",
+      "Select Accounts: 8-Oz Jack Link's Beef Jerky (Various) from $6 w/ S&S",
+      "Walgreens Holiday Sale: Holiday, Personal Care, Beauty & More Up to 50% Off + Free Pickup on $10+"
     ]
   },
   "iPhone in Canada deals": {
-    "ok_at": "2026-12-26T18:51:13Z",
+    "ok_at": "2026-12-26T22:37:43Z",
     "items": 10,
     "last_error": null,
     "sample": [
@@ -41,17 +41,17 @@
     ]
   },
   "SmartCanucks": {
-    "ok_at": "2026-12-26T18:51:13Z",
+    "ok_at": "2026-12-26T22:37:43Z",
     "items": 20,
     "last_error": null,
     "sample": [
-      "Knix & Kt. by Knix Canada Boxing Day Sale 2026: Save up to 70% Off Everything",
-      "Abercrombie & Fitch Canada Boxing Day 2026 Deals: Semi-Annual Season Sale up to 50% off + Extra 25% off Clearance",
-      "Zara Canada: Boxing Day Sale from 40% off"
+      "Sephora Canada Boxing Day Sale & Deals 2026: Extra 20% off Sale Items with Promo Code",
+      "Mountain Warehouse Canada Boxing Week 2026 Deals: Sale up to 60% off + Extra 10% off with Promo Code",
+      "Kitchen Stuff Plus Canada Boxing Day Sale 2026: Door Crasher Deals up to 70% off + More"
     ]
   },
   "9to5Toys": {
-    "ok_at": "2026-12-26T18:51:14Z",
+    "ok_at": "2026-12-26T22:37:43Z",
     "items": 50,
     "last_error": null,
     "sample": [
@@ -61,13 +61,13 @@
     ]
   },
   "MobileSyrup": {
-    "ok_at": "2026-12-26T18:51:13Z",
+    "ok_at": "2026-12-26T22:37:43Z",
     "items": 20,
     "last_error": null,
     "sample": [
-      "Samsung Boxing Day deals: save big on Galaxy phones, tablets and wearables",
-      "Steam Boxing Day deals: big savings on 2026 releases and Canadian-made games",
-      "Rogers reports data breach, ‘certain’ customer details may be exposed"
+      "Walmart Boxing Day deals: save on everything from AirPods to robot vacuums",
+      "PlayStation Boxing Day deals: save big on 2026 releases and old faves",
+      "The Mobile Shop Boxing Week Deals: up to $375 in PC points"
     ]
   }
 }
