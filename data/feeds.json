@@ -1,37 +1,37 @@
 {
   "RedFlagDeals Hot Deals": {
-    "ok_at": "2026-12-26T22:37:43Z",
-    "items": 14,
+    "ok_at": "2026-12-27T01:55:18Z",
+    "items": 15,
     "last_error": null,
     "sample": [
-      "[ebox] ebox ftth 1Gbps $55 mobtly (69) $100 gift card",
-      "[Sporting Life] Arc’teryx women’s Patera Parka 40% off + 15% Rakuten, full size run",
-      "[Ripley's Aquarium] Make your Boxing Day one to remember with 40% off Flex Tickets to Ripley’s Aquarium of Canada"
+      "[Freedom Mobile] Freedom $40/125gb $45/200gb",
+      "[Costco] Anda Seat Dark Knight Premium Black Office Chair - $269.97 - YMMV",
+      "[Canon.ca] Canon PIXMA TR2620a Wireless All-In-One Inkjet Printer/Copier/Scanner"
     ]
   },
   "camelcamelcamel CA top drops": {
     "ok_at": "2026-12-26T22:37:43Z",
     "items": 20,
-    "last_error": null,
+    "last_error": "HTTP Error 403: Forbidden",
     "sample": [
       "SHA CERLIN Queen Size Lift Up ...c Storage Bed Frame Light Grey - down 10.81% ($40.00) to $329.99 from $369.99",
       "Fantasia symphonica & Spanish Dances - down 18.69% ($5.63) to $24.49 from $30.12",
       "Lews Fishing LSCBC1 Speed Cover, Universal, Black - down 11.69% ($2.37) to $17.91 from $20.28"
     ],
-    "last_error_at": "2026-12-26T18:51:13Z"
+    "last_error_at": "2026-12-27T01:55:18Z"
   },
   "Slickdeals frontpage": {
-    "ok_at": "2026-12-26T22:37:43Z",
+    "ok_at": "2026-12-27T01:55:18Z",
     "items": 25,
     "last_error": null,
     "sample": [
-      "COZY KISS Soft Dog Couch Cover w/ Plush Faux Fur (various) from $12 + Free S&H",
-      "Select Accounts: 8-Oz Jack Link's Beef Jerky (Various) from $6 w/ S&S",
-      "Walgreens Holiday Sale: Holiday, Personal Care, Beauty & More Up to 50% Off + Free Pickup on $10+"
+      "9.8\" Conwithna Sweet Home Metal Key Holder Hooks Organizer $3.85",
+      "Lenovo Yoga 7a 2-in-1 Laptop: 16\" 2K Touch, Ryzen AI 7 445, 16GB RAM, 1TB SSD $850 + Free S&H",
+      "Texas Roadhouse: Buy $50 in Gift Cards Online, Get a $10 Bonus (12/26 Only)"
     ]
   },
   "iPhone in Canada deals": {
-    "ok_at": "2026-12-26T22:37:43Z",
+    "ok_at": "2026-12-27T01:55:19Z",
     "items": 10,
     "last_error": null,
     "sample": [
@@ -41,17 +41,17 @@
     ]
   },
   "SmartCanucks": {
-    "ok_at": "2026-12-26T22:37:43Z",
+    "ok_at": "2026-12-27T01:55:19Z",
     "items": 20,
     "last_error": null,
     "sample": [
-      "Sephora Canada Boxing Day Sale & Deals 2026: Extra 20% off Sale Items with Promo Code",
-      "Mountain Warehouse Canada Boxing Week 2026 Deals: Sale up to 60% off + Extra 10% off with Promo Code",
-      "Kitchen Stuff Plus Canada Boxing Day Sale 2026: Door Crasher Deals up to 70% off + More"
+      "Columbia Sportswear Canada Boxing Day Sale & Deals 2026: Save 20-40% off",
+      "RW&CO. Canada Boxing Day Sale 2026: Save 50% off Regular Price Items + Sale up to 60% off + Extra 20% off",
+      "Alo Yoga Canada Boxing Day 2026 Sale: Save up to 30%"
     ]
   },
   "9to5Toys": {
-    "ok_at": "2026-12-26T22:37:43Z",
+    "ok_at": "2026-12-27T01:55:19Z",
     "items": 50,
     "last_error": null,
     "sample": [
@@ -61,7 +61,7 @@
     ]
   },
   "MobileSyrup": {
-    "ok_at": "2026-12-26T22:37:43Z",
+    "ok_at": "2026-12-27T01:55:19Z",
     "items": 20,
     "last_error": null,
     "sample": [
