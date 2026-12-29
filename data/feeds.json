@@ -1,37 +1,37 @@
 {
   "RedFlagDeals Hot Deals": {
-    "ok_at": "2026-12-29T12:55:30Z",
+    "ok_at": "2026-12-29T20:37:37Z",
     "items": 15,
     "last_error": null,
     "sample": [
-      "[Staples] ASUS TUF A18 18&quot; Gaming Laptop - AMD Ryzen 7 260 - NVIDIA RTX 5060 GPU sale $1,899.96($2,299.99)",
-      "[Staples] MSI Cyborg 17 17.3&quot; FHD Gaming Laptop - Intel Core 5-210H sale $1,599.97($1,799.99)",
-      "[Staples] HP HyperX Alloy Core RGB Gaming Keyboard sale $49.97($69.99)"
+      "[Amazon] $299 (63% off) UGREEN NAS DXP4800 Plus 4-Bay NAS,",
+      "[Ubiquiti] Unifi G4 Doorbell Pro (Wifi) $450",
+      "[Memory Express] $800 IdeaPad Slim 3i 15IWC11 Ultrabook w/ Core™ 5 320, 16GB DDR5, 512 GB NVMe SSD, 15.3in IPS, WiFI 6, Win 11 Home"
     ]
   },
   "camelcamelcamel CA top drops": {
-    "ok_at": "2026-12-29T12:55:31Z",
+    "ok_at": "2026-12-29T20:37:38Z",
     "items": 20,
     "last_error": null,
     "sample": [
-      "No Exit (Vinyl) - down 17.88% ($9.99) to $45.87 from $55.86",
-      "Sewing Love: Handmade Clothes for Any Body - down 24.11% ($7.22) to $22.73 from $29.95",
-      "Black Pill: How I Witnessed th... and Capture American Politics - down 6.09% ($1.36) to $20.98 from $22.34"
+      "Pfister Vedra Bathroom Sink Fa...ished Chrome Finish, LF048VEDC - down 5.76% ($4.89) to $79.98 from $84.87",
+      "Caron Simply Soft Fuchsia Yarn...- 315 Yards - Knitting/Crochet - down 21.53% ($5.81) to $21.18 from $26.99",
+      "Sun Zero Cooper Floral Waterco...t Curtain Panel 40\" X 63\" Gray - down 53.01% ($18.86) to $16.72 from $35.58"
     ],
     "last_error_at": "2026-12-28T22:26:12Z"
   },
   "Slickdeals frontpage": {
-    "ok_at": "2026-12-29T12:55:31Z",
+    "ok_at": "2026-12-29T20:37:38Z",
     "items": 25,
     "last_error": null,
     "sample": [
-      "Ozark Trail Men's Performance Beanie $5.95 + Free S&H on $35+",
-      "Nike Giannis Immortality 5 Basketball Shoes (Black/Volt, Sizes 11-12.5) $47.90 + Free S&H",
-      "WORKPRO 6-Pc Magnetic Screwdriver Set w/ Wall-Mount Organizer $7 + Free S&H on $35+"
+      "Walgreens Holiday Candy Clearance (Various) 50% Off + Free Pickup on $10+",
+      "256GB PNY PRO Elite V2 USB 3.2 Gen 2 USB Type A Flash Drive $33 + Free S&H",
+      "CELOX Dish Brush w/ Built-In Soap Dispenser & 2 Brush Refills (3 Colors) $6.80"
     ]
   },
   "iPhone in Canada deals": {
-    "ok_at": "2026-12-29T12:55:31Z",
+    "ok_at": "2026-12-29T20:37:39Z",
     "items": 10,
     "last_error": null,
     "sample": [
@@ -41,33 +41,33 @@
     ]
   },
   "SmartCanucks": {
-    "ok_at": "2026-12-29T12:55:31Z",
+    "ok_at": "2026-12-29T20:37:39Z",
     "items": 20,
     "last_error": null,
     "sample": [
-      "Haleon Canada: Get a Rebate of up to $75 When You Purchase Participating Products",
-      "Freshco Ontario Flyer Deals December 31st – January 6th",
-      "Epic Games Freebie: Get Alien: Isolation for FREE"
+      "Swarovski Canada: up to an Extra 20% off Sale",
+      "Gap Canada: Winter Sale up to 70% off + More",
+      "Peoples Jewellers Canada: Boxing Day Sale up to 50% off + Extra 20% off Clearance"
     ]
   },
   "9to5Toys": {
-    "ok_at": "2026-12-29T12:55:31Z",
+    "ok_at": "2026-12-29T20:37:39Z",
     "items": 50,
     "last_error": null,
     "sample": [
-      "New Beats 360 ANC headphones with Black Knit Cushions drop back to all-time low at $100 off",
-      "This Apple Studio Display XDR just hit the Amazon all-time low at $300 off (Or $540 off via Apple Refurb)",
-      "Satechi’s Apple-style Thunderbolt 5 CubeDock upgrades your 2027 setup at $80 off"
+      "Today’s Android app deals and freebies: Rogue Gambit, Dune, more",
+      "EGO’s 24-inch two-stage cordless snow blower + 2x batteries hits $1,499 low, more at up to $200 off from $299",
+      "MacBook Neo still sitting down at holiday pricing, all colors starting at $629"
     ]
   },
   "MobileSyrup": {
-    "ok_at": "2026-12-29T12:55:31Z",
+    "ok_at": "2026-12-29T20:37:38Z",
     "items": 20,
     "last_error": null,
     "sample": [
-      "Yes, someone managed to play GTA VI on a pregnancy test",
-      "You now need to pay for the Rabbit R1’s free AI features",
-      "Nothing’s CEO is looking for phone owners to help solve battery problem"
+      "Google says hacker stole Gemini code in data breach",
+      "MobileSyrup’s top 10 games of 2026",
+      "PlayStation admits it’s been using your data to develop and train AI"
     ]
   }
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T12:55:31Z",
+  "updated": "2026-12-29T20:37:39Z",
   "sources": [
     "RedFlagDeals Hot Deals",
     "camelcamelcamel CA top drops",
@@ -10,6 +10,18 @@
     "9to5Toys"
   ],
   "deals": [
+    {
+      "id": "rss:https://ca.camelcamelcamel.com/product/1107674530",
+      "kind": "drop",
+      "source": "camelcamelcamel CA top drops",
+      "title": "Stahl's Illustrated Substance Use and Impulsive Disorders - down 82.83% ($65.42) to $13.56 from $78.98",
+      "url": "https://ca.camelcamelcamel.com/product/1107674530",
+      "price": 65.42,
+      "avg": null,
+      "drop": 82,
+      "posted": "Tue, 29 Dec 2026 12:31:21 PST",
+      "found": "2026-12-29T20:37:39Z"
+    },
     {
       "id": "rss:https://slickdeals.net/f/20571684-amazon-fresh-80-off-at-checkout-50-off-and-20-on-health-beauty-supplements-pet-etc?utm_source=rss&utm_content=fp&utm_medium=RSS2",
       "kind": "drop",
