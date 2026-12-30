@@ -1,37 +1,37 @@
 {
   "RedFlagDeals Hot Deals": {
-    "ok_at": "2026-12-30T16:33:27Z",
+    "ok_at": "2026-12-30T22:29:50Z",
     "items": 15,
     "last_error": null,
     "sample": [
-      "[Amazon.ca] Lenovo IdeaPad Slim 3i 15&quot; Laptop - Intel Core 3, 256GB SSD, 8GB RAM - $529.99 (was $1,149.99, 54% off)",
-      "[GOG.com] Anna's Quest FREE",
-      "[Epic Games] Free Game - Another Crab's Treasure"
+      "[Ebi ten] [Vancouver] ebi ten $1.50 prawn tem(pura) 12/31 only",
+      "[Walmart] Pinty's (Chicken Breast chunks, wings - various flavours) $8.78",
+      "[Wendy's] Wendy's Wednesday Free 6 piece Nuggets with $7 Purchase"
     ]
   },
   "camelcamelcamel CA top drops": {
-    "ok_at": "2026-12-30T16:33:27Z",
+    "ok_at": "2026-12-30T22:29:50Z",
     "items": 20,
     "last_error": null,
     "sample": [
-      "Logitech G PRO X 2 Lightspeed ...ireless Gaming Headset - White - down 15.63% ($50.00) to $269.99 from $319.99",
-      "JET Equipment & Tools 408196-1...brid Air Hose-Super Heavy Duty - down 8.35% ($11.82) to $129.70 from $141.52",
-      "JET Equipment & Tools 101256-3...s Chain Hoist-Super Heavy Duty - down 24.15% ($461.73) to $1,449.92 from $1,911.65"
+      "Creepshow (1982) - Limited Edi...teelbook 4K Ultra HD + Blu-ray - down 24.82% ($12.41) to $37.58 from $49.99",
+      "LUXE Bidet NEO 320 - Warm Wate...tachment for Toilet Seat, Gold - down 10.57% ($9.72) to $82.20 from $91.92",
+      "Logitech G PRO X 2 Lightspeed ...ireless Gaming Headset - White - down 15.63% ($50.00) to $269.99 from $319.99"
     ],
     "last_error_at": "2026-12-28T22:26:12Z"
   },
   "Slickdeals frontpage": {
-    "ok_at": "2026-12-30T16:33:27Z",
+    "ok_at": "2026-12-30T22:29:50Z",
     "items": 25,
     "last_error": null,
     "sample": [
-      "4-Pack Febreze Small Spaces Bathroom Air Freshener: Refresh & Energize $6 & More w/ S&S",
-      "GIGABYTE B550M K AMD B550 AM4 Micro-ATX Motherboard $64.30 + Free S&H",
-      "Luminox Moon Valley CARBONOX 43mm Swiss Quartz Watch (Black Dial / Strap) $174 + $9.82 S/H"
+      "2-Pk 3.3' Amasuki Magnetic Fast Chargers for Apple Watch $5 + Free S&H w/ Prime",
+      "Nikon NIKKOR Z 24-70mm f/2.8 S Optical Zoom Lens (Nikon Z Mount) $1148 + Free S&H",
+      "Scarlet Darkness Women's Mesh Maxi Dress w/ Ruched Waist $16 + Free S&H"
     ]
   },
   "iPhone in Canada deals": {
-    "ok_at": "2026-12-30T16:33:27Z",
+    "ok_at": "2026-12-30T22:29:51Z",
     "items": 10,
     "last_error": null,
     "sample": [
@@ -41,7 +41,7 @@
     ]
   },
   "SmartCanucks": {
-    "ok_at": "2026-12-30T16:33:28Z",
+    "ok_at": "2026-12-30T22:29:51Z",
     "items": 20,
     "last_error": null,
     "sample": [
@@ -51,23 +51,23 @@
     ]
   },
   "9to5Toys": {
-    "ok_at": "2026-12-30T16:33:28Z",
+    "ok_at": "2026-12-30T22:29:51Z",
     "items": 50,
     "last_error": null,
     "sample": [
+      "Mid-week Android app deals and freebies: Reawait, Purrfect, Fishfolk, more",
       "Anker’s Apple-like Dynamic 65W Nano Charger is iPhone 18 Pro/Duo-ready at just $16 (38% off)",
-      "Skip the separate AI subs: AskAny puts 50+ models in one place for $28 (Reg. $499)",
-      "Worx’s 8A corded 2-in-1 electric chainsaw + polesaw is back at an $80 low ($40 off)"
+      "Skip the separate AI subs: AskAny puts 50+ models in one place for $28 (Reg. $499)"
     ]
   },
   "MobileSyrup": {
-    "ok_at": "2026-12-30T16:33:27Z",
+    "ok_at": "2026-12-30T22:29:50Z",
     "items": 20,
     "last_error": null,
     "sample": [
-      "Brad’s favourite movies of 2026",
-      "Google to kill Pixel’s Camera Coach features in early 2027",
-      "Locked phones, junk fees, and more – here are the top telecom stories of 2026"
+      "Nothing Headphones are all over Toronto",
+      "Elon Musk’s SpaceX reportedly caught using Anthropic AI to train Grok",
+      "Anthropic pulls hidden Claude tool that scanned users’ desktops"
     ]
   }
 }
