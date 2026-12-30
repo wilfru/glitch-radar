@@ -1,37 +1,37 @@
 {
   "RedFlagDeals Hot Deals": {
-    "ok_at": "2026-12-30T08:40:15Z",
+    "ok_at": "2026-12-30T16:33:27Z",
     "items": 15,
     "last_error": null,
     "sample": [
-      "[Amazon.ca] Starfrit Electric Grill &amp; Panini Press, Ceramic Non-Stick, 1000W sale $19.97($34.97)",
-      "[Best Buy, Amazon] Philips Shaver Series 5000 Wet and Dry Rotary Shaver sale $59.99($99.99)",
-      "[Walmart] Cuisinart Air Fryer + Convection Toaster Oven by Cuisinart, 7-1 Oven sale $139.97($249.97)"
+      "[Amazon.ca] Lenovo IdeaPad Slim 3i 15&quot; Laptop - Intel Core 3, 256GB SSD, 8GB RAM - $529.99 (was $1,149.99, 54% off)",
+      "[GOG.com] Anna's Quest FREE",
+      "[Epic Games] Free Game - Another Crab's Treasure"
     ]
   },
   "camelcamelcamel CA top drops": {
-    "ok_at": "2026-12-30T08:40:15Z",
+    "ok_at": "2026-12-30T16:33:27Z",
     "items": 20,
     "last_error": null,
     "sample": [
-      "Le Cordon Bleu Culinary Arts School: Volumes 1-7 - down 5.51% ($38.54) to $661.46 from $700.00",
-      "Apple Studio Display - Nano-Te...ure Glass - VESA Mount Adapter - down 8.97% ($250.99) to $2,548.00 from $2,798.99",
-      "UFOria - down 31.79% ($13.66) to $29.31 from $42.97"
+      "Logitech G PRO X 2 Lightspeed ...ireless Gaming Headset - White - down 15.63% ($50.00) to $269.99 from $319.99",
+      "JET Equipment & Tools 408196-1...brid Air Hose-Super Heavy Duty - down 8.35% ($11.82) to $129.70 from $141.52",
+      "JET Equipment & Tools 101256-3...s Chain Hoist-Super Heavy Duty - down 24.15% ($461.73) to $1,449.92 from $1,911.65"
     ],
     "last_error_at": "2026-12-28T22:26:12Z"
   },
   "Slickdeals frontpage": {
-    "ok_at": "2026-12-30T08:40:15Z",
+    "ok_at": "2026-12-30T16:33:27Z",
     "items": 25,
     "last_error": null,
     "sample": [
-      "Wendy's Restaurant: Happy Bacon Day! App Offer: Wendy's Jr. Bacon Cheeseburger $0.01 w/ Qualifying Purchase (Valid 12/30 Only)",
-      "Gamdias Aura GLV2 360mm ARGB Liquid CPU Cooler w/ 3x 120mm Fans (Black or White) $30 + Free S&H",
-      "$1000 Marriott Bonvoy eGift Card (Email Delivery) $900"
+      "4-Pack Febreze Small Spaces Bathroom Air Freshener: Refresh & Energize $6 & More w/ S&S",
+      "GIGABYTE B550M K AMD B550 AM4 Micro-ATX Motherboard $64.30 + Free S&H",
+      "Luminox Moon Valley CARBONOX 43mm Swiss Quartz Watch (Black Dial / Strap) $174 + $9.82 S/H"
     ]
   },
   "iPhone in Canada deals": {
-    "ok_at": "2026-12-30T08:40:16Z",
+    "ok_at": "2026-12-30T16:33:27Z",
     "items": 10,
     "last_error": null,
     "sample": [
@@ -41,33 +41,33 @@
     ]
   },
   "SmartCanucks": {
-    "ok_at": "2026-12-30T08:40:16Z",
+    "ok_at": "2026-12-30T16:33:28Z",
     "items": 20,
     "last_error": null,
     "sample": [
-      "Food Basics Ontario Flyer Deals: December 31st – January 6th",
-      "Chapman’s Canada: Request Your Free Annual $3 Coupon for 2027!",
-      "Swarovski Canada: up to an Extra 20% off Sale"
+      "allbirds Canada: 50% off + Extra 20% off When You Buy Two Pairs",
+      "Adidas Canada: Sale up to 50% off + Buy a $100 Gift Card for $75",
+      "Aldo Canada: Winter Sale up to 50% off"
     ]
   },
   "9to5Toys": {
-    "ok_at": "2026-12-30T08:40:16Z",
+    "ok_at": "2026-12-30T16:33:28Z",
     "items": 50,
     "last_error": null,
     "sample": [
-      "Today’s Android app deals and freebies: Rogue Gambit, Dune, more",
-      "EGO’s 24-inch two-stage cordless snow blower + 2x batteries hits $1,499 low, more at up to $200 off from $299",
-      "MacBook Neo still sitting down at holiday pricing, all colors starting at $629"
+      "Anker’s Apple-like Dynamic 65W Nano Charger is iPhone 18 Pro/Duo-ready at just $16 (38% off)",
+      "Skip the separate AI subs: AskAny puts 50+ models in one place for $28 (Reg. $499)",
+      "Worx’s 8A corded 2-in-1 electric chainsaw + polesaw is back at an $80 low ($40 off)"
     ]
   },
   "MobileSyrup": {
-    "ok_at": "2026-12-30T08:40:16Z",
+    "ok_at": "2026-12-30T16:33:27Z",
     "items": 20,
     "last_error": null,
     "sample": [
-      "Streaming in Canada on Crave, Netflix, Paramount+ and Prime Video [Dec. 28-Jan. 3]",
-      "Google says hacker stole Gemini code in data breach",
-      "MobileSyrup’s top 10 games of 2026"
+      "Brad’s favourite movies of 2026",
+      "Google to kill Pixel’s Camera Coach features in early 2027",
+      "Locked phones, junk fees, and more – here are the top telecom stories of 2026"
     ]
   }
 }
