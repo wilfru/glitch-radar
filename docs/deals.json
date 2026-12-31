@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T02:58:42Z",
+  "updated": "2026-12-31T10:29:27Z",
   "sources": [
     "RedFlagDeals Hot Deals",
     "camelcamelcamel CA top drops",
@@ -10,6 +10,18 @@
     "9to5Toys"
   ],
   "deals": [
+    {
+      "id": "rss:https://ca.camelcamelcamel.com/product/B00GSXMYRU",
+      "kind": "drop",
+      "source": "camelcamelcamel CA top drops",
+      "title": "Spectrum Sweep Wall Mount Coat Rack 5 Hooks, Chrome - down 71.81% ($28.00) to $10.99 from $38.99",
+      "url": "https://ca.camelcamelcamel.com/product/B00GSXMYRU",
+      "price": 28.0,
+      "avg": null,
+      "drop": 71,
+      "posted": "Wed, 30 Dec 2026 20:41:43 PST",
+      "found": "2026-12-31T10:29:27Z"
+    },
     {
       "id": "rss:https://ca.camelcamelcamel.com/product/1107674530",
       "kind": "drop",
