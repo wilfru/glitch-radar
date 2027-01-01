@@ -1,37 +1,37 @@
 {
   "RedFlagDeals Hot Deals": {
-    "ok_at": "2027-01-01T12:47:22Z",
+    "ok_at": "2027-01-01T20:40:08Z",
     "items": 15,
     "last_error": null,
     "sample": [
-      "[Popeyes] 8pc Signature Chicken, $19.99",
-      "[Amazon.ca] Blink Outdoor 4 Floodlight Camera - $55.99 - 60% off",
-      "[Costco] Costco New year's Day tire sale, $60 to $100 off plus extra $65 giftcard for exec on Michelin. $50 to $150 off wheels"
+      "[Montana's] CAA members: Free Taster Plate of Pork Back Ribs with a beverage purchase on January 12th (dine-in only)",
+      "[LotoQuebec] LotoQuebec daily spin til January 26 $1-10 free credits [QC][18+][Account needed]",
+      "[Walmart] Ninja Air Fryer XL, Grey, 1750W, AF150WMC On sale for $79.98"
     ]
   },
   "camelcamelcamel CA top drops": {
-    "ok_at": "2027-01-01T12:47:22Z",
+    "ok_at": "2027-01-01T20:40:08Z",
     "items": 20,
     "last_error": null,
     "sample": [
-      "Pop-Up Peekaboo! Disney Winnie the Pooh - down 10.95% ($1.97) to $16.02 from $17.99",
-      "Pokémon Coloring Adventures #2: Legendary & Mythical Pokémon - down 16.05% ($3.53) to $18.46 from $21.99",
-      "The Lion, the Witch and the Wa... Classic Fantasy Tale for Kids - down 10.72% ($1.34) to $11.16 from $12.50"
+      "Mary Magdalene - down 11.77% ($2.00) to $14.99 from $16.99",
+      "Hallmark Baby Shower Thank You...by Girl) Elephant, Fox, Rabbit - down 5.75% ($0.94) to $15.40 from $16.34",
+      "Delta RP5648WH Dual Loop Bathroom Drain Stopper in White - down 65.66% ($32.51) to $17.00 from $49.51"
     ],
     "last_error_at": "2026-12-28T22:26:12Z"
   },
   "Slickdeals frontpage": {
-    "ok_at": "2027-01-01T12:47:23Z",
+    "ok_at": "2027-01-01T20:40:08Z",
     "items": 25,
     "last_error": null,
     "sample": [
-      "Costco Members: Kenneth Cole Men's Dress Shoes (Black or Brown) $47 + Free S&H",
-      "6-Pack 28-Oz Cento Organic Certified San Marzano Whole Peeled Tomatoes $16.20 w/ S&S",
-      "45W 10000mAh Mokin Fast Charging Power Bank w/ Built-In Usb-C Cable (Pink) $14"
+      "Racokky 3000mAh Rechargeable Magnetic Dimmable 360° LED Wall Light $6",
+      "3-Port wegear 100W GaN Slim Wall Charger w/ Foldable Plug (2x USB-C, 1x USB-A) $17",
+      "2-pk ECO-WORTHY 195W N-Type 18BB Bifacial Monocrystalline Solar Panel $150.20 + Free S&H"
     ]
   },
   "iPhone in Canada deals": {
-    "ok_at": "2027-01-01T12:47:24Z",
+    "ok_at": "2027-01-01T20:40:08Z",
     "items": 10,
     "last_error": null,
     "sample": [
@@ -41,33 +41,33 @@
     ]
   },
   "SmartCanucks": {
-    "ok_at": "2027-01-01T12:47:24Z",
+    "ok_at": "2027-01-01T20:40:09Z",
     "items": 20,
     "last_error": null,
     "sample": [
-      "Carter’s OshKosh B’gosh Canada: Boxing Week up to 60% off + Extra 30% off Clearance + More",
-      "Amazon Canada Deals: Save 50% on a Cordless Snow Shovel, Brushless Electric Snow Blower with LED Light 12-Inch, Using Promo Code",
-      "Official Hot Canadian Deals and Coupons to go With Flyer Savings December 31st – January 6th"
+      "Browns Shoes Canada Boxing Week Sale: Extra 40% off Select Styles",
+      "Bouclair Canada: 25% off Regular Priced Items + Deals from $14.97",
+      "Cabela’s & Bass Pro Shops Canada: Boxing Week Sale up to 50% off + Free Shipping on Orders of $49 with Promo Code"
     ]
   },
   "9to5Toys": {
-    "ok_at": "2027-01-01T12:47:24Z",
+    "ok_at": "2027-01-01T20:40:09Z",
     "items": 50,
     "last_error": null,
     "sample": [
+      "Amazon’s new Android Alexa Tablets just dropped back to all-time lows from $130 (Up to $160 off)",
       "M6 Mac mini and Mac Studio hit best Amazon prices ever at up to $300 off to kick off 2027",
-      "Stores open and closed for New Year’s Day 2027: Holiday hours for Walmart, Best Buy, Costco, more",
-      "Best Buy launches 2027 New Year Sale: Apple, TVs up to $2,000 off, Switch 2 gear, more"
+      "Stores open and closed for New Year’s Day 2027: Holiday hours for Walmart, Best Buy, Costco, more"
     ]
   },
   "MobileSyrup": {
-    "ok_at": "2027-01-01T12:47:23Z",
+    "ok_at": "2027-01-01T20:40:08Z",
     "items": 20,
     "last_error": null,
     "sample": [
+      "Best Phones of 2026: Canadian edition",
       "Health Canada investigating LED face mask following complaints of “burning sensation”",
-      "Anthropic CEO says security will be top priority in 2027",
-      "Hackers are looking to exploit new iOS vulnerabilities"
+      "Anthropic CEO says security will be top priority in 2027"
     ]
   }
 }
